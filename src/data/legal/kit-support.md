@@ -30,7 +30,7 @@ It notes a day without drinks, so the day counts as one. A day with nothing logg
 
 ### Why does Kit look tired?
 
-Kit reflects your last seven logged days. Any drinks in them show on Kit: duller, droopier and, after a lot, grey and melted. Each day you log with no drinks helps Kit feel better, and seven bring it back. A day with nothing logged changes nothing.
+Kit reflects your last seven logged days. Any drinks in them show on Kit: tired, then drowsy, then unwell and, after a lot, a sickly green with its eyes closed. Each day you log with no drinks helps Kit feel better, and seven bring it back. A day with nothing logged changes nothing.
 
 ### What is free, and what is Kit Pro?
 
