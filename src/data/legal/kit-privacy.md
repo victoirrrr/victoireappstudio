@@ -2,13 +2,13 @@
 app: kit
 kind: privacy
 title: Kit privacy policy
-description: What Kit keeps, where it keeps it, and what it never does. No account, no ads, no analytics.
-updated: 2026-11-18
+description: What Kit keeps, where it keeps it, and what it never does. No account, no ads, no tracking.
+updated: 2026-11-29
 ---
 
 ## The short version
 
-Kit has no account, no ads, no analytics and no crash reporting. What you log stays on your iPhone. I make Kit, and I cannot see your logs.
+Kit has no account, no ads and no crash reporting. What you log stays on your iPhone. Kit sends a few anonymous usage events so I can see how the app is used, never what you log, and you can turn that off. I make Kit, and I cannot see your logs.
 
 Kit is made by Vijay Kumar, trading as Victoir App Studio. If you have a question about your data, email [hello@victoirappstudio.com](mailto:hello@victoirappstudio.com).
 
@@ -35,6 +35,14 @@ You can change both in the Health app at any time.
 
 If you allow it, Kit uses your approximate location to show the weather on the Today screen. Kit keeps the location in memory only and never stores it. To get the forecast, your approximate location is sent to Apple's WeatherKit, which is covered by Apple's privacy policy.
 
+## Anonymous usage (you can turn it off)
+
+Kit sends anonymous usage events to [TelemetryDeck](https://telemetrydeck.com), a privacy-focused analytics service, so I can see how Kit is used. For example: the app was opened, a log was saved, the Kit Pro screen was shown, a subscription was started, and why you started using Kit if you chose a reason during setup.
+
+- It never sends what you drink, how much, whether a day had drinks, your notes, prices, mornings, Health data, your name or your intention.
+- Each event carries a random ID created on your iPhone. It isn't linked to your Apple Account, iCloud or you.
+- Turn it off in Kit's Settings, under Your data, with "Share anonymous usage".
+
 ## Face ID
 
 If you turn on the Face ID lock, iOS checks your face. Kit never receives face data, only a yes or no from iOS.
@@ -45,8 +53,8 @@ Kit Pro is bought through Apple. Apple handles the payment; Kit only learns whet
 
 ## What Kit does not do
 
-- No analytics, usage tracking or crash reporting.
-- No third-party code or services, only Apple's.
+- No usage tracking across apps or websites, and no crash reporting.
+- No third-party code. The only outside service is TelemetryDeck, for the anonymous usage events above.
 - No ads and no tracking across apps or websites.
 - Nothing is sold or shared.
 
