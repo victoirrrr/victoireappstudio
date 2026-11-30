@@ -3,7 +3,7 @@ app: kit
 kind: privacy
 title: Kit privacy policy
 description: What Kit keeps, where it keeps it, and what it never does. No account, no ads, no tracking.
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 ## The short version
@@ -31,9 +31,9 @@ If you turn on **Sync with iCloud** in Kit's settings, Kit keeps a copy of your 
 
 You can change both in the Health app at any time.
 
-## Weather and location (optional)
+## Location
 
-If you allow it, Kit uses your approximate location to show the weather on the Today screen. Kit keeps the location in memory only and never stores it. To get the forecast, your approximate location is sent to Apple's WeatherKit, which is covered by Apple's privacy policy.
+Kit does not use your location.
 
 ## Anonymous usage (you can turn it off)
 
