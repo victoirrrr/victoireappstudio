@@ -28,9 +28,9 @@ Only you. They stay on your iPhone. If you turn on Sync with iCloud, a copy also
 
 It notes a day without drinks, so the day counts as one. A day with nothing logged stays "not logged", and Kit never guesses.
 
-### Why does Kit look tired?
+### Does Kit judge me?
 
-Kit reflects your last seven logged days. Any drinks in them show on Kit: tired, then drowsy, then unwell and, after a lot, a sickly green with its eyes closed. Each day you log with no drinks helps Kit feel better, and seven bring it back. A day with nothing logged changes nothing.
+Never. Kit stays by your side whatever the day looks like. Log honestly, drinks or none, and Kit simply notices.
 
 ### What is free, and what is Kit Pro?
 
