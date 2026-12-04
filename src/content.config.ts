@@ -39,6 +39,9 @@ const apps = defineCollection({
     scene: z.object({ file: z.string(), alt: z.string(), focus: z.string().default('50% 50%') }).optional(),
     // No photo yet: the home showcase shows these three screens (file names in screens/) on the app's own colour.
     stage: z.array(z.string()).length(3).optional(),
+    // Built before release: the app's page exists at /<slug> behind the password in worker/index.js,
+    // with no App Store badge, no index and no link from any other page.
+    privatePage: z.boolean().optional(),
     // The featured-app section: headline, body and three rows (title + short note).
     feature: z
       .object({

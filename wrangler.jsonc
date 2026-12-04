@@ -3,8 +3,13 @@
 {
   "name": "victoireappstudio",
   "compatibility_date": "2026-11-01",
+  // A small Worker in front of the files, only for the paths below: it asks for a password before
+  // Kit's page (built before release). The password is the KIT_PASSWORD secret, never in this repo.
+  "main": "./worker/index.js",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/kit", "/kit/", "/kit/index.html"],
     // /kit serves dist/kit/index.html, and /kit/ redirects to /kit (matches the site's canonical URLs)
     "html_handling": "drop-trailing-slash",
     // unknown paths get dist/404.html with a 404 status

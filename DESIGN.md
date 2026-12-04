@@ -115,12 +115,16 @@ A real photo (`scene`) replaces the panel as soon as one exists.
 
 ## Kit on release day
 
-Kit's page (`/kit`), home showcase, footer link, sitemap entry and JSON-LD are built (4 Dec 2026) but stay off while
-`src/data/apps/kit.json` has `"status": "soon"`. Preview locally with `PREVIEW_APPS=kit npm run dev` (never set it in Cloudflare).
+Kit's page is live at `/kit` behind a password (owner request, 4 Dec 2026): `"privatePage": true` in kit.json builds it,
+and `worker/index.js` asks for the password (the `KIT_PASSWORD` Cloudflare secret; any user name). It has no App Store badge,
+is noindex, and nothing links to it. `/kit/privacy` and `/kit/support` stay open for App Review.
+The home showcase, footer link, sitemap entry and JSON-LD stay off while kit.json has `"status": "soon"`.
+Preview them locally with `PREVIEW_APPS=kit npm run dev` (never set it in Cloudflare).
 After pressing Release in App Store Connect:
-1. In `kit.json` set `"status": "live"` and `"statusLabel": "Live"`.
-2. Open https://apps.apple.com/app/id6804800015 and check it shows Kit; if Apple gives a different link, paste it into `appStoreUrl`.
-3. Commit and push to `main`.
+1. In `kit.json` set `"status": "live"` and `"statusLabel": "Live"`, and delete `"privatePage": true`.
+2. In `wrangler.jsonc` delete the `"main"` line, `"binding"` and `"run_worker_first"`, so /kit opens without a password.
+3. Open https://apps.apple.com/app/id6804800015 and check it shows Kit; if Apple gives a different link, paste it into `appStoreUrl`.
+4. Commit and push to `main`.
 
 ## Anti-references
 

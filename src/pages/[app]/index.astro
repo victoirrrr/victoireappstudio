@@ -15,12 +15,12 @@ import { appJsonLd, graph } from '../../lib/jsonld';
 
 export const getStaticPaths = (async () => {
   const apps = await getApps();
-  return apps.filter((a) => a.isLive).map((app) => ({ params: { app: app.slug }, props: { app } }));
+  return apps.filter((a) => a.hasPage).map((app) => ({ params: { app: app.slug }, props: { app } }));
 }) satisfies GetStaticPaths;
 
 const { app } = Astro.props as { app: App };
 const EMAIL = 'hello@victoirappstudio.com';
-const store = storeLink(app, `page-${app.slug}`);
+const store = app.isLive ? storeLink(app, `page-${app.slug}`) : null;
 const docs = (await getCollection('legal')).filter((d) => d.data.app === app.slug);
 const has = (kind: string) => docs.some((d) => d.data.kind === kind);
 const screens = app.screens.slice(0, 5).map((file, i) => ({
@@ -40,8 +40,9 @@ const arrow = '<path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stro
 <Base
   title={`${app.name}: ${app.subtitle ?? app.tagline} · Victoir App Studio`}
   description={app.oneLiner}
-  appStoreId={app.appStoreId}
-  jsonLd={graph([appJsonLd(app, Astro.site!)])}
+  appStoreId={app.isLive ? app.appStoreId : null}
+  jsonLd={app.isLive ? graph([appJsonLd(app, Astro.site!)]) : null}
+  noindex={!app.isLive}
 >
   <Nav />
   <main id="main">
@@ -64,6 +65,7 @@ const arrow = '<path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stro
                 <img src="/badges/app-store-black.svg" alt="" width="120" height="40" />
               </a>
             )}
+            {!store && <span class="intro__soon">Coming soon to the App Store</span>}
             <a class="link-arrow" href="#help">Help and support <svg viewBox="0 0 12 12" aria-hidden="true" set:html={arrow} /></a>
           </div>
           {app.priceNote && <p class="intro__note" data-pop style="--d:5">{app.price}. {app.priceNote}.</p>}
@@ -169,6 +171,7 @@ const arrow = '<path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stro
   .intro__badge { display: block; transition: transform var(--t-spring) var(--spring); }
   .intro__badge:hover { transform: translateY(-3px); }
   .intro__badge img { height: 48px; width: auto; }
+  .intro__soon { display: inline-flex; align-items: center; height: 48px; padding: 0 var(--s-5); border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; font-size: var(--fs-small); }
   .intro__note { font-size: var(--fs-small); color: var(--ink-2); }
   .intro__shot {
     justify-self: center;

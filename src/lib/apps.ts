@@ -31,6 +31,8 @@ export interface App extends AppData {
   /** Present when the app is live and has spotlightTitle + spotlight in its JSON. */
   spot: { screens: ImageMetadata[]; card: ImageMetadata; cardFocus: string } | null;
   isLive: boolean;
+  /** Has a page at /<slug>: live apps, plus a privatePage app before release (password-protected). */
+  hasPage: boolean;
   /** "Free · Health & Fitness · 4+ · v3.0", only from facts that exist. */
   facts: string;
 }
@@ -71,6 +73,7 @@ export async function getApps(): Promise<App[]> {
             }
           : null,
       isLive: (data.status === 'live' || preview.has(data.slug)) && Boolean(data.appStoreUrl),
+      hasPage: false,
       facts: [
         data.price,
         data.category,
@@ -80,7 +83,7 @@ export async function getApps(): Promise<App[]> {
         .filter(Boolean)
         .join(' · '),
     } satisfies App;
-  });
+  }).map((a) => ({ ...a, hasPage: a.isLive || Boolean(a.privatePage) }));
 
   const orders = new Set<number>();
   for (const a of apps) {

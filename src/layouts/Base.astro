@@ -11,9 +11,11 @@ interface Props {
   appStoreId?: string | null;
   /** A schema.org JSON-LD string (src/lib/jsonld.ts). */
   jsonLd?: string | null;
+  /** Keep the page out of search (pages built before an app is released). */
+  noindex?: boolean;
 }
 
-const { title, description, ogImage = '/og/home.png', appStoreId, jsonLd } = Astro.props;
+const { title, description, ogImage = '/og/home.png', appStoreId, jsonLd, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const og = ogImage ? new URL(ogImage, Astro.site) : null;
 ---
@@ -26,6 +28,7 @@ const og = ogImage ? new URL(ogImage, Astro.site) : null;
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
     <meta name="theme-color" content="#F6F5F6" />
     <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512" />
