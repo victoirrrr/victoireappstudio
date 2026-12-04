@@ -1,5 +1,6 @@
 ---
-// One live app on the home page: the owner's photo of the app in use, wide, with a text card
+// One live app on the home page: the owner's photo of the app in use (or, until there is one, three
+// real screens on the app's own colour), wide, with a text card
 // over its lower corner: icon, number and category, headline, the rating with
 // one real review, the App Store badge and a link to the app's own page. Sides alternate.
 import { Picture } from 'astro:assets';
@@ -20,17 +21,29 @@ const arrow = '<path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stro
 ---
 
 <article class:list={['show', { 'show--flip': flip }]} id={app.slug} aria-labelledby={`${id}-h`}>
-  <div class="show__photo" data-pop>
-    <Picture
-      src={app.sceneImage!}
-      formats={['avif']}
-      fallbackFormat="webp"
-      widths={[640, 1000, 1400, 1774]}
-      sizes="(max-width: 1248px) calc(100vw - 48px), 1200px"
-      alt={app.scene!.alt}
-      style={`object-position:${app.scene!.focus}`}
-    />
-  </div>
+  {app.sceneImage ? (
+    <div class="show__photo" data-pop>
+      <Picture
+        src={app.sceneImage}
+        formats={['avif']}
+        fallbackFormat="webp"
+        widths={[640, 1000, 1400, 1774]}
+        sizes="(max-width: 1248px) calc(100vw - 48px), 1200px"
+        alt={app.scene!.alt}
+        style={`object-position:${app.scene!.focus}`}
+      />
+    </div>
+  ) : (
+    <div class="show__photo show__stage" data-pop style={`--stage:${app.palette.bg}`}>
+      <ul aria-label={`${app.name} screens`}>
+        {app.stageImages!.map((img, i) => (
+          <li class="stage__phone">
+            <Picture src={img} formats={['avif']} fallbackFormat="webp" widths={[260, 520]} sizes="(max-width: 767px) 34vw, 260px" alt={`${app.name} screen ${i + 1}`} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  )}
 
   <div class="show__card" data-pop style="--d:1">
     <div class="show__top">
@@ -87,6 +100,34 @@ const arrow = '<path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stro
   }
   .show__photo:hover :global(img) { scale: 1.02; }
 
+  /* No photo yet: three real screens on the app's own colour. */
+  .show__stage { background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--stage) 80%, #fff 6%), var(--stage)); }
+  .show__stage ul {
+    list-style: none;
+    margin: 0;
+    padding: 0 var(--s-6);
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--s-5);
+  }
+  .show--flip .show__stage ul { justify-content: flex-start; }
+  .stage__phone {
+    width: min(17%, 220px);
+    padding: 6px;
+    border-radius: 36px;
+    background: #0E0B0D;
+    box-shadow: 0 50px 90px -40px rgba(0, 0, 0, .8), inset 0 0 0 1px rgb(255 255 255 / 0.14);
+    rotate: -4deg;
+    transition: rotate var(--t-spring) var(--spring), translate var(--t-spring) var(--spring);
+  }
+  .stage__phone:nth-child(2) { rotate: 3deg; translate: 0 -6%; }
+  .stage__phone:nth-child(3) { rotate: -2deg; translate: 0 4%; }
+  .stage__phone:hover { rotate: 0deg; }
+  .show__stage .stage__phone :global(img) { width: 100%; height: auto; border-radius: 30px; display: block; }
+  .show__stage:hover :global(img) { scale: 1; }
+
   .show__card {
     grid-column: 1 / span 5;
     align-self: end;
@@ -131,9 +172,16 @@ const arrow = '<path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stro
   @media (max-width: 1023px) {
     .show__card, .show--flip .show__card { grid-column: 2 / span 10; grid-row: 2; margin: calc(-1 * var(--s-8)) 0 0; }
     .show__photo { aspect-ratio: 16 / 10; height: auto; min-height: 0; }
+    .show__stage { aspect-ratio: auto; }
+    .show__stage ul, .show--flip .show__stage ul { justify-content: center; padding: var(--s-7) var(--s-6) calc(var(--s-8) + var(--s-6)); }
+    .stage__phone { width: 26%; }
   }
   @media (max-width: 767px) {
     .show__photo { aspect-ratio: 4 / 3; border-radius: var(--r-card); }
+    .show__stage { aspect-ratio: auto; }
+    .show__stage ul, .show--flip .show__stage ul { gap: var(--s-3); padding: var(--s-6) var(--s-3) calc(var(--s-6) + var(--s-5)); }
+    .stage__phone { width: 30%; padding: 4px; border-radius: 22px; }
+    .show__stage .stage__phone :global(img) { border-radius: 18px; }
     .show__card, .show--flip .show__card { grid-column: 1 / -1; margin: calc(-1 * var(--s-6)) var(--s-3) 0; padding: var(--s-5); }
   }
 </style>

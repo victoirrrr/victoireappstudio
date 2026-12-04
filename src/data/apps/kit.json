@@ -4,11 +4,11 @@
   "order": 3,
   "status": "soon",
   "statusLabel": "Soon",
-  "appStoreName": null,
-  "appStoreUrl": null,
-  "appStoreId": null,
-  "subtitle": null,
-  "oneLiner": "A quiet drink tracker with a small companion who never judges. Fewer drinks, better mornings.",
+  "appStoreName": "Kit: Alcohol Tracker Companion",
+  "appStoreUrl": "https://apps.apple.com/app/id6804800015",
+  "appStoreId": "6804800015",
+  "subtitle": "Track drinks, expenses & mood",
+  "oneLiner": "A drink diary with a small red friend who's always on your side. Log a drink in one tap, mark the nights off, and see how your mornings compare.",
   "kind": "a drink diary for iPhone",
   "spotlightTitle": null,
   "chips": [
@@ -16,11 +16,11 @@
     "Mornings",
     "Private"
   ],
-  "category": null,
-  "price": null,
-  "priceNote": null,
+  "category": "Health & Fitness",
+  "price": "Free",
+  "priceNote": "Kit Pro is free for 14 days, then $4.99/mo or $34.99/yr",
   "ageRating": null,
-  "version": null,
+  "version": "1.0",
   "palette": {
     "bg": "#1E1E2E",
     "tint": "#1E1E2E",
@@ -29,18 +29,43 @@
   },
   "icon": true,
   "screens": [
-    "2-today.png",
-    "3-log.png",
-    "4-journal.png",
-    "5-insights.png",
-    "6-insights-cards.png",
-    "1-today-empty.png",
-    "7-kit-pro.png"
+    "01-today.png",
+    "02-log.png",
+    "04-night-off.png",
+    "05-insights.png",
+    "08-journal.png",
+    "06-mornings.png",
+    "07b-customize.png"
   ],
   "breakout": "breakout.png",
   "family": "kit",
   "siteUrl": "/kit",
   "privacyUrl": "/kit/privacy",
   "supportUrl": "/kit/support",
-  "supportEmail": "hello@victoirappstudio.com"
+  "supportEmail": "hello@victoirappstudio.com",
+  "tagline": "A drink diary that never judges",
+  "stage": [
+    "04-night-off.png",
+    "01-today.png",
+    "05-insights.png"
+  ],
+  "feature": {
+    "title": "Kit counts your drinks without keeping score.",
+    "body": "Log a drink in one tap, or tap No drinks on a night off. Kit shows what you had, what it cost and how your mornings felt. No streaks, no lectures, and your logs stay on your phone.",
+    "rowsTitle": "From a night out to the morning after",
+    "rows": [
+      {
+        "title": "Log a drink",
+        "note": "One tap"
+      },
+      {
+        "title": "Mark a night off",
+        "note": "No drinks"
+      },
+      {
+        "title": "Say how the morning feels",
+        "note": "Rough to Fresh"
+      }
+    ]
+  }
 }

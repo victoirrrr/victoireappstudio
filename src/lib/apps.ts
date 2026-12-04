@@ -25,6 +25,8 @@ export interface App extends AppData {
   /** App Store marketing screenshots by home-page slot, when the app has them. */
   /** The lifestyle photo for the home showcase (the app in use), when the app has one. */
   sceneImage: ImageMetadata | null;
+  /** Three screens for the home showcase when the app has no photo yet. */
+  stageImages: ImageMetadata[] | null;
   promoImages: { hero: ImageMetadata; list: ImageMetadata; feature: ImageMetadata; extra: ImageMetadata } | null;
   /** Present when the app is live and has spotlightTitle + spotlight in its JSON. */
   spot: { screens: ImageMetadata[]; card: ImageMetadata; cardFocus: string } | null;
@@ -32,6 +34,12 @@ export interface App extends AppData {
   /** "Free · Health & Fitness · 4+ · v3.0", only from facts that exist. */
   facts: string;
 }
+
+// Local preview of an app that is built but not released: PREVIEW_APPS=kit npm run dev.
+// Never set it in Cloudflare; the live site only shows apps whose JSON says status "live".
+const preview = new Set(
+  ((import.meta.env.PREVIEW_APPS as string | undefined) ?? '').split(',').map((s) => s.trim()).filter(Boolean),
+);
 
 export async function getApps(): Promise<App[]> {
   const entries = await getCollection('apps');
@@ -45,6 +53,7 @@ export async function getApps(): Promise<App[]> {
       screenImages: data.screens.map((s) => img(data.slug, `screens/${s}`)),
       breakoutImage: data.breakout ? img(data.slug, data.breakout) : null,
       sceneImage: data.scene ? img(data.slug, data.scene.file) : null,
+      stageImages: data.stage ? data.stage.map((s) => img(data.slug, `screens/${s}`)) : null,
       promoImages: data.promo
         ? {
             hero: img(data.slug, `promo/${data.promo.hero}`),
@@ -54,14 +63,14 @@ export async function getApps(): Promise<App[]> {
           }
         : null,
       spot:
-        data.status === 'live' && data.spotlightTitle && data.spotlight
+        (data.status === 'live' || preview.has(data.slug)) && data.spotlightTitle && data.spotlight
           ? {
               screens: data.spotlight.screens.map((s) => img(data.slug, `screens/${s}`)),
               card: img(data.slug, `screens/${data.spotlight.card}`),
               cardFocus: data.spotlight.cardFocus,
             }
           : null,
-      isLive: data.status === 'live' && Boolean(data.appStoreUrl),
+      isLive: (data.status === 'live' || preview.has(data.slug)) && Boolean(data.appStoreUrl),
       facts: [
         data.price,
         data.category,

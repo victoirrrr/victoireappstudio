@@ -24,7 +24,7 @@ Scope: the studio's iOS apps only. No CV, consulting or career content.
 
 ## App roster rules
 
-- Live apps, in this order: **Kwesti (01), Morb (02).** Kit joins as a main app when it ships.
+- Live apps, in this order: **Kwesti (01), Morb (02).** Kit (03) is built and waiting for release (see "Kit on release day").
 - **Unlaunched apps are anonymous.** Kit, Kit Pouch and GLP-1 show only as blank tiles (the logo's star on a dark squircle) labelled "Coming soon".
   No name, icon, screenshot or description of them appears anywhere on the public site, its sitemap or its footer.
   Their privacy and support pages stay at their URLs for App Store review, unlinked.
@@ -106,6 +106,21 @@ Building since 2025 · 500+ downloads · 4.8 average App Store rating. Use nothi
 When it goes live, set `status: "live"` and `appStoreUrl`, and add `tagline`, `promo {hero, list, feature}` and `feature {title, body, rowsTitle, rows[3]}`.
 Add `scene {file, alt, focus}` (a photo of the app in use) for its home showcase. It then gets a showcase, its own page, a footer link and JSON-LD with no code change.
 The hero shows the first two live apps.
+
+## Apps without a photo yet
+
+An app with `stage` (three file names from `screens/`) and no `scene` gets a showcase panel in its own `palette.bg`
+with those three real screens in tilted phone frames. Its page intro shows the first screen in a phone frame when there is no `promo`.
+A real photo (`scene`) replaces the panel as soon as one exists.
+
+## Kit on release day
+
+Kit's page (`/kit`), home showcase, footer link, sitemap entry and JSON-LD are built (4 Dec 2026) but stay off while
+`src/data/apps/kit.json` has `"status": "soon"`. Preview locally with `PREVIEW_APPS=kit npm run dev` (never set it in Cloudflare).
+After pressing Release in App Store Connect:
+1. In `kit.json` set `"status": "live"` and `"statusLabel": "Live"`.
+2. Open https://apps.apple.com/app/id6804800015 and check it shows Kit; if Apple gives a different link, paste it into `appStoreUrl`.
+3. Commit and push to `main`.
 
 ## Anti-references
 

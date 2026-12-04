@@ -28,6 +28,7 @@ const screens = app.screens.slice(0, 5).map((file, i) => ({
   alt: `${app.name} screen: ${file.replace(/^\d+[-_]/, '').replace(/\.png$/, '').replace(/[-_]/g, ' ')}`,
 }));
 const help = [
+  has('support') && { href: `/${app.slug}/support`, title: 'Help and answers', note: 'Common questions, answered.' },
   has('privacy') && { href: `/${app.slug}/privacy`, title: 'Privacy policy', note: 'What the app keeps, and where.' },
   has('terms') && { href: `/${app.slug}/terms`, title: 'Terms of use', note: 'The rules for using the app.' },
   { href: `mailto:${EMAIL}?subject=${encodeURIComponent(`${app.name} support`)}`, title: 'Email support', note: EMAIL },
@@ -67,9 +68,13 @@ const arrow = '<path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stro
           </div>
           {app.priceNote && <p class="intro__note" data-pop style="--d:5">{app.price}. {app.priceNote}.</p>}
         </div>
-        {app.promoImages && (
+        {app.promoImages ? (
           <div class="intro__shot" data-pop style="--d:2">
             <Picture src={app.promoImages.hero} formats={['avif']} fallbackFormat="webp" widths={[340, 680]} sizes="(max-width: 767px) 70vw, 340px" alt={`${app.name} on the App Store`} loading="eager" fetchpriority="high" />
+          </div>
+        ) : app.screenImages[0] && (
+          <div class="intro__shot intro__shot--phone" data-pop style={`--d:2;--stage:${app.palette.bg}`}>
+            <Picture src={app.screenImages[0]} formats={['avif']} fallbackFormat="webp" widths={[320, 640]} sizes="(max-width: 767px) 64vw, 320px" alt={screens[0]?.alt ?? `${app.name} screen`} loading="eager" fetchpriority="high" />
           </div>
         )}
       </div>
@@ -175,6 +180,8 @@ const arrow = '<path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stro
     transition: rotate var(--t-spring) var(--spring);
   }
   .intro__shot:hover { rotate: 0deg; }
+  .intro__shot--phone { width: min(320px, 64vw); padding: 7px; border-radius: 44px; background: #0E0B0D; box-shadow: var(--shadow-phone), inset 0 0 0 1px rgb(255 255 255 / 0.12); }
+  .intro__shot--phone :global(img) { border-radius: 37px; display: block; }
   .intro__shot :global(img) { width: 100%; height: auto; }
 
   /* ---------- photo */

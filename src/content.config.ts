@@ -37,6 +37,8 @@ const apps = defineCollection({
     // The home showcase photo: the app in use (src/assets/apps/<slug>/<file>), its alt text, and
     // where to keep in frame when a narrow screen crops it (object-position).
     scene: z.object({ file: z.string(), alt: z.string(), focus: z.string().default('50% 50%') }).optional(),
+    // No photo yet: the home showcase shows these three screens (file names in screens/) on the app's own colour.
+    stage: z.array(z.string()).length(3).optional(),
     // The featured-app section: headline, body and three rows (title + short note).
     feature: z
       .object({

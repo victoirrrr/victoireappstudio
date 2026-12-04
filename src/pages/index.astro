@@ -12,7 +12,11 @@ import { getApps } from '../lib/apps';
 import { appJsonLd, graph } from '../lib/jsonld';
 
 const apps = await getApps();
-const shown = apps.filter((a) => a.isLive && a.feature && a.sceneImage);
+const kitLive = apps.some((a) => a.slug === 'kit' && a.isLive);
+const description = kitLive
+  ? 'Kwesti, Morb and Kit: iPhone apps for weekly side quests, studio-made phone recordings and a drink diary that never judges, made by one person.'
+  : 'Kwesti and Morb: iPhone apps for weekly side quests and for phone recordings that sound studio-made, made by one person.';
+const shown = apps.filter((a) => a.isLive && a.feature && (a.sceneImage || a.stageImages));
 const jsonLd = graph([
   { '@type': 'Organization', name: 'Victoir App Studio', url: Astro.site!.toString(), logo: new URL('/icon-512.png', Astro.site).toString(), founder: { '@type': 'Person', name: 'Vijay Kumar' } },
   ...apps.filter((a) => a.isLive).map((a) => appJsonLd(a, Astro.site!)),
@@ -21,7 +25,7 @@ const jsonLd = graph([
 
 <Base
   title="Victoir App Studio: iPhone apps built with real purpose"
-  description="Kwesti and Morb: iPhone apps for weekly side quests and for phone recordings that sound studio-made, made by one person."
+  description={description}
   ogImage="/og/home.png"
   jsonLd={jsonLd}
 >

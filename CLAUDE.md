@@ -22,8 +22,9 @@ Design system: @DESIGN.md (single source of truth; never invent colours, fonts o
   tilted screenshots, scroll entrances and a cursor ripple are WANTED. The owner saw the gate-compliant
   version and chose this one ("Go back to bouncy"). They override the taste-skill's layout and motion
   rules; close its gate with --done and the owner's words. Font is Apple's system stack (SF Pro).
-- Unlaunched apps (Kit, Kit Pouch, GLP-1) are anonymous "Coming soon" slots: never show their name,
-  icon, screens or copy on public pages, sitemap or footer.
+- Unlaunched apps (Kit Pouch, GLP-1, and Kit until release) are anonymous "Coming soon" slots: never show their name,
+  icon, screens or copy on public pages, sitemap or footer. Kit's section is built and switches on with
+  `"status": "live"` in kit.json on release day (DESIGN.md "Kit on release day").
 - One email for everything, on every app's pages (contact, support, privacy, terms): hello@victoirappstudio.com.
   Never hello@morbapp.com or hello@kwesti.co.
 - Owner-confirmed figures only: building since 2025, 500+ downloads, 4.8 average rating.
