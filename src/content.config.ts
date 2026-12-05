@@ -36,7 +36,8 @@ const apps = defineCollection({
     promo: z.object({ hero: z.string(), list: z.string(), feature: z.string(), extra: z.string() }).optional(),
     // The home showcase photo: the app in use (src/assets/apps/<slug>/<file>), its alt text, and
     // where to keep in frame when a narrow screen crops it (object-position).
-    scene: z.object({ file: z.string(), alt: z.string(), focus: z.string().default('50% 50%') }).optional(),
+    // card: which side the text card sits on, when the photo's subject needs the other side clear (default: alternate).
+    scene: z.object({ file: z.string(), alt: z.string(), focus: z.string().default('50% 50%'), card: z.enum(['left', 'right']).optional() }).optional(),
     // No photo yet: the home showcase shows these three screens (file names in screens/) on the app's own colour.
     stage: z.array(z.string()).length(3).optional(),
     // Built before release: the app's page exists at /<slug> behind the password in worker/index.js,

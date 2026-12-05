@@ -117,7 +117,7 @@ A real photo (`scene`) replaces the panel as soon as one exists.
 
 Released 5 Dec 2026 (https://apps.apple.com/us/app/kit-alcohol-tracker-companion/id6804800015).
 Its hero card `promo/hero.png` was made from the real Today screen on Kit red, with copy from the store listing,
-until the owner has App Store marketing frames like Morb's and Kwesti's. Its home showcase uses `stage` until there is a `scene` photo.
+until the owner has App Store marketing frames like Morb's and Kwesti's. Its home showcase and page use the owner's photo `scene.webp` (5 Dec 2026), with the card on the left to keep the phone clear.
 
 ## Anti-references
 

@@ -12,7 +12,7 @@ interface Props {
   index: number;
 }
 const { app, index } = Astro.props;
-const flip = index % 2 === 1;
+const flip = app.scene?.card ? app.scene.card === 'right' : index % 2 === 1;
 const f = app.feature!;
 const store = storeLink(app, `showcase-${app.slug}`);
 const review = app.reviews?.[0];

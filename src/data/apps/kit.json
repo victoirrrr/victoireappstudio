@@ -73,5 +73,11 @@
     "list": "hero.png",
     "feature": "hero.png",
     "extra": "hero.png"
+  },
+  "scene": {
+    "file": "scene.webp",
+    "alt": "An iPhone on a wooden side table at night showing Kit's Today screen, one drink logged, beside a small red Kit figure, a mug and a lamp, with a man asleep on the sofa behind",
+    "focus": "62% 50%",
+    "card": "left"
   }
 }
