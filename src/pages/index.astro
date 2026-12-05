@@ -14,7 +14,7 @@ import { appJsonLd, graph } from '../lib/jsonld';
 const apps = await getApps();
 const kitLive = apps.some((a) => a.slug === 'kit' && a.isLive);
 const description = kitLive
-  ? 'Kwesti, Morb and Kit: iPhone apps for weekly side quests, studio-made phone recordings and a drink diary that never judges, made by one person.'
+  ? 'Morb, Kit and Kwesti: iPhone apps for studio-made phone recordings, a drink diary that never judges and weekly side quests, made by one person.'
   : 'Kwesti and Morb: iPhone apps for weekly side quests and for phone recordings that sound studio-made, made by one person.';
 const shown = apps.filter((a) => a.isLive && a.feature && (a.sceneImage || a.stageImages));
 const jsonLd = graph([

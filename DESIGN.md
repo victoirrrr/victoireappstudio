@@ -24,7 +24,7 @@ Scope: the studio's iOS apps only. No CV, consulting or career content.
 
 ## App roster rules
 
-- Live apps, in this order: **Kwesti (01), Morb (02).** Kit (03) is built and waiting for release (see "Kit on release day").
+- Live apps, in this order (owner, 5 Dec 2026): **Morb (01), Kit (02), Kwesti (03).** The hero shows Kit in front and Morb behind.
 - **Unlaunched apps are anonymous.** Kit, Kit Pouch and GLP-1 show only as blank tiles (the logo's star on a dark squircle) labelled "Coming soon".
   No name, icon, screenshot or description of them appears anywhere on the public site, its sitemap or its footer.
   Their privacy and support pages stay at their URLs for App Store review, unlinked.
@@ -113,18 +113,11 @@ An app with `stage` (three file names from `screens/`) and no `scene` gets a sho
 with those three real screens in tilted phone frames. Its page intro shows the first screen in a phone frame when there is no `promo`.
 A real photo (`scene`) replaces the panel as soon as one exists.
 
-## Kit on release day
+## Kit
 
-Kit's page is live at `/kit` behind a password (owner request, 4 Dec 2026): `"privatePage": true` in kit.json builds it,
-and `worker/index.js` asks for the password (the `KIT_PASSWORD` Cloudflare secret; any user name). It has no App Store badge,
-is noindex, and nothing links to it. `/kit/privacy` and `/kit/support` stay open for App Review.
-The home showcase, footer link, sitemap entry and JSON-LD stay off while kit.json has `"status": "soon"`.
-Preview them locally with `PREVIEW_APPS=kit npm run dev` (never set it in Cloudflare).
-After pressing Release in App Store Connect:
-1. In `kit.json` set `"status": "live"` and `"statusLabel": "Live"`, and delete `"privatePage": true`.
-2. In `wrangler.jsonc` delete the `"main"` line, `"binding"` and `"run_worker_first"`, so /kit opens without a password.
-3. Open https://apps.apple.com/app/id6804800015 and check it shows Kit; if Apple gives a different link, paste it into `appStoreUrl`.
-4. Commit and push to `main`.
+Released 5 Dec 2026 (https://apps.apple.com/us/app/kit-alcohol-tracker-companion/id6804800015).
+Its hero card `promo/hero.png` was made from the real Today screen on Kit red, with copy from the store listing,
+until the owner has App Store marketing frames like Morb's and Kwesti's. Its home showcase uses `stage` until there is a `scene` photo.
 
 ## Anti-references
 

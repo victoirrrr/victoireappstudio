@@ -1,11 +1,11 @@
 {
   "name": "Kit",
   "slug": "kit",
-  "order": 3,
-  "status": "soon",
-  "statusLabel": "Soon",
+  "order": 2,
+  "status": "live",
+  "statusLabel": "Live",
   "appStoreName": "Kit: Alcohol Tracker Companion",
-  "appStoreUrl": "https://apps.apple.com/app/id6804800015",
+  "appStoreUrl": "https://apps.apple.com/us/app/kit-alcohol-tracker-companion/id6804800015",
   "appStoreId": "6804800015",
   "subtitle": "Track drinks, expenses & mood",
   "oneLiner": "A drink diary with a small red friend who's always on your side. Log a drink in one tap, mark the nights off, and see how your mornings compare.",
@@ -19,7 +19,7 @@
   "category": "Health & Fitness",
   "price": "Free",
   "priceNote": "Kit Pro is free for 14 days, then $4.99/mo or $34.99/yr",
-  "ageRating": null,
+  "ageRating": "18+",
   "version": "1.0",
   "palette": {
     "bg": "#1E1E2E",
@@ -68,5 +68,10 @@
       }
     ]
   },
-  "privatePage": true
+  "promo": {
+    "hero": "hero.png",
+    "list": "hero.png",
+    "feature": "hero.png",
+    "extra": "hero.png"
+  }
 }

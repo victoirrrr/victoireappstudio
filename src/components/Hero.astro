@@ -7,7 +7,9 @@ import Sparkle from './Sparkle.astro';
 
 const apps = await getApps();
 const live = apps.filter((a) => a.isLive && a.promoImages);
-const [front, back] = live; // Kwesti in front, Morb behind
+// The first two live apps: the second in front (right), the first behind (left). Today: Kit in front, Morb behind.
+const [back, front] = live;
+const pair = [front, back].filter(Boolean);
 ---
 
 <section class="hero" aria-labelledby="hero-h">
@@ -44,7 +46,7 @@ const [front, back] = live; // Kwesti in front, Morb behind
           <Picture src={front.promoImages!.hero} formats={['avif']} fallbackFormat="webp" widths={[340, 680]} sizes="(max-width: 767px) 52vw, 340px" alt="" loading="eager" fetchpriority="high" />
         </div>
       )}
-      {live.map((a, i) => (
+      {pair.map((a, i) => (
         <div class={`float float--${i}`} data-pop style={`--d:${5 + i}`}>
           <div class="bob">
             {a.iconImage && <Picture src={a.iconImage} formats={['avif']} fallbackFormat="webp" width={88} height={88} densities={[1, 2]} alt="" class="app-icon" />}
