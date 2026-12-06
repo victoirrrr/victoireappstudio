@@ -1,6 +1,6 @@
 {
-  "name": "Kuit",
-  "slug": "kuit",
+  "name": "Qit",
+  "slug": "qit",
   "order": 4,
   "status": "in-progress",
   "statusLabel": "In the works",
@@ -31,8 +31,8 @@
   "screens": [],
   "breakout": "breakout.png",
   "family": null,
-  "siteUrl": "/kuit",
-  "privacyUrl": "/kuit/privacy",
-  "supportUrl": "/kuit/support",
+  "siteUrl": "/qit",
+  "privacyUrl": "/qit/privacy",
+  "supportUrl": "/qit/support",
   "supportEmail": "hello@victoirappstudio.com"
 }
