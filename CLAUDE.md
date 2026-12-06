@@ -22,7 +22,7 @@ Design system: @DESIGN.md (single source of truth; never invent colours, fonts o
   tilted screenshots, scroll entrances and a cursor ripple are WANTED. The owner saw the gate-compliant
   version and chose this one ("Go back to bouncy"). They override the taste-skill's layout and motion
   rules; close its gate with --done and the owner's words. Font is Apple's system stack (SF Pro).
-- Unlaunched apps (Kit Pouch, GLP-1) are anonymous "Coming soon" slots: never show their name,
+- Unlaunched apps (Ebb, formerly Kit Pouch, renamed 6 Dec 2026; GLP-1) are anonymous "Coming soon" slots: never show their name,
   icon, screens or copy on public pages, sitemap or footer. Kit is live (5 Dec 2026).
 - One email for everything, on every app's pages (contact, support, privacy, terms): hello@victoirappstudio.com.
   Never hello@morbapp.com or hello@kwesti.co.

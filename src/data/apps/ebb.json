@@ -1,6 +1,6 @@
 {
-  "name": "Kit Pouch",
-  "slug": "kit-pouch",
+  "name": "Ebb",
+  "slug": "ebb",
   "order": 4,
   "status": "in-progress",
   "statusLabel": "In the works",
@@ -8,7 +8,7 @@
   "appStoreUrl": null,
   "appStoreId": null,
   "subtitle": null,
-  "oneLiner": "A calm plan to quit nicotine pouches, one day at a time.",
+  "oneLiner": "A dated plan that steps you down from nicotine pouches to zero, one daily limit at a time.",
   "kind": "a plan to quit nicotine pouches",
   "spotlightTitle": null,
   "chips": [
@@ -30,9 +30,9 @@
   "icon": true,
   "screens": [],
   "breakout": "breakout.png",
-  "family": "kit",
-  "siteUrl": "/kit-pouch",
-  "privacyUrl": "/kit-pouch/privacy",
-  "supportUrl": "/kit-pouch/support",
+  "family": null,
+  "siteUrl": "/ebb",
+  "privacyUrl": "/ebb/privacy",
+  "supportUrl": "/ebb/support",
   "supportEmail": "hello@victoirappstudio.com"
 }
