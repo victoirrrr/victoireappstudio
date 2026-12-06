@@ -1,2 +1,5 @@
-# Kit Pouch was renamed Ebb (6 Dec 2026)
-/kit-pouch/* /ebb/:splat 301
+# Kit Pouch became Ebb, then Kuit (6 Dec 2026)
+/ebb/* /kuit/:splat 301
+/ebb /kuit 301
+/kit-pouch/* /kuit/:splat 301
+/kit-pouch /kuit 301

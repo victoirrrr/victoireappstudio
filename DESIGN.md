@@ -25,7 +25,7 @@ Scope: the studio's iOS apps only. No CV, consulting or career content.
 ## App roster rules
 
 - Live apps, in this order (owner, 5 Dec 2026): **Morb (01), Kit (02), Kwesti (03).** The hero shows Kit in front and Morb behind.
-- **Unlaunched apps are anonymous.** Ebb (formerly Kit Pouch) and GLP-1 show only as blank tiles (the logo's star on a dark squircle) labelled "Coming soon".
+- **Unlaunched apps are anonymous.** Kuit (formerly Kit Pouch, then Ebb) and GLP-1 show only as blank tiles (the logo's star on a dark squircle) labelled "Coming soon".
   No name, icon, screenshot or description of them appears anywhere on the public site, its sitemap or its footer.
   Their privacy and support pages stay at their URLs for App Store review, unlinked.
 - The coming-soon count comes from the data: every app that is not live is one blank slot.

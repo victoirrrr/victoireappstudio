@@ -1,6 +1,6 @@
 {
-  "name": "Ebb",
-  "slug": "ebb",
+  "name": "Kuit",
+  "slug": "kuit",
   "order": 4,
   "status": "in-progress",
   "statusLabel": "In the works",
@@ -31,8 +31,8 @@
   "screens": [],
   "breakout": "breakout.png",
   "family": null,
-  "siteUrl": "/ebb",
-  "privacyUrl": "/ebb/privacy",
-  "supportUrl": "/ebb/support",
+  "siteUrl": "/kuit",
+  "privacyUrl": "/kuit/privacy",
+  "supportUrl": "/kuit/support",
   "supportEmail": "hello@victoirappstudio.com"
 }

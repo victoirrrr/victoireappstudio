@@ -1,8 +1,8 @@
 ---
-app: ebb
+app: kuit
 kind: support
-title: Ebb help
-description: Answers to common questions about Ebb, the plan to quit nicotine pouches, and how to reach me.
+title: Kuit help
+description: Answers to common questions about Kuit, the plan to quit nicotine pouches, and how to reach me.
 updated: 2026-12-06
 ---
 
@@ -14,7 +14,7 @@ Email [hello@victoirappstudio.com](mailto:hello@victoirappstudio.com). It helps 
 
 ### How does the plan work?
 
-You answer a few short questions about your goal and how you use pouches. Ebb then builds a dated plan with a daily limit that steps your strength down first, then your count, until you reach zero. You can also pick your own quit date, or stop today.
+You answer a few short questions about your goal and how you use pouches. Kuit then builds a dated plan with a daily limit that steps your strength down first, then your count, until you reach zero. You can also pick your own quit date, or stop today.
 
 ### Can I change my plan?
 
@@ -22,7 +22,7 @@ Yes. From your plan you can move your quit date sooner or later, stay on a step 
 
 ### I had a pouch after my quit day. Do I start over?
 
-No. Log it and carry on. Ebb never wipes your progress for one slip.
+No. Log it and carry on. Kuit never wipes your progress for one slip.
 
 ### What does the craving help do?
 
@@ -34,15 +34,15 @@ Yes. Profile, then Export data, makes a CSV file of your pouch and craving logs.
 
 ### How do I restore or cancel my subscription?
 
-Your subscription is through Apple. To restore it, use Restore on the subscription screen. To cancel, open your iPhone's Settings, tap your name, then Subscriptions. Erasing your data in Ebb does not cancel it.
+Your subscription is through Apple. To restore it, use Restore on the subscription screen. To cancel, open your iPhone's Settings, tap your name, then Subscriptions. Erasing your data in Kuit does not cancel it.
 
 ### Can I stop the usage counts?
 
-Yes. Profile, then Privacy, then Share anonymous usage counts. See the [privacy policy](/ebb/privacy) for what they include.
+Yes. Profile, then Privacy, then Share anonymous usage counts. See the [privacy policy](/kuit/privacy) for what they include.
 
 ## Help with quitting
 
-Ebb is a tracking and planning tool, not medical advice. See the [terms of use](/ebb/terms). It does not recommend a nicotine strength or dose, and it cannot diagnose anything. For free support:
+Kuit is a tracking and planning tool, not medical advice. See the [terms of use](/kuit/terms). It does not recommend a nicotine strength or dose, and it cannot diagnose anything. For free support:
 
 - **UK:** [NHS Stop Smoking Services](https://www.nhs.uk/live-well/quit-smoking/nhs-stop-smoking-services-help-you-quit/)
 - **US:** [Build your quit plan at Smokefree.gov](https://smokefree.gov/build-your-quit-plan)

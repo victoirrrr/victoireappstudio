@@ -1,18 +1,18 @@
 ---
-app: ebb
+app: kuit
 kind: privacy
-title: Ebb privacy policy
-description: What Ebb keeps on your iPhone, the two services it uses, and how to turn usage counts off.
+title: Kuit privacy policy
+description: What Kuit keeps on your iPhone, the two services it uses, and how to turn usage counts off.
 updated: 2026-12-06
 ---
 
 ## The short version
 
-Ebb has no account and no ads. Your answers, your plan and your logs stay on your iPhone. It uses two outside services: RevenueCat, to check your subscription, and TelemetryDeck, to count anonymous usage, which you can turn off.
+Kuit has no account and no ads. Your answers, your plan and your logs stay on your iPhone. It uses two outside services: RevenueCat, to check your subscription, and TelemetryDeck, to count anonymous usage, which you can turn off.
 
-Ebb is made by Vijay Kumar, trading as Victoir App Studio. If you have a question about your data, email [hello@victoirappstudio.com](mailto:hello@victoirappstudio.com).
+Kuit is made by Vijay Kumar, trading as Victoir App Studio. If you have a question about your data, email [hello@victoirappstudio.com](mailto:hello@victoirappstudio.com).
 
-## What Ebb keeps on your iPhone
+## What Kuit keeps on your iPhone
 
 - Your answers from the start: your goal, your reasons, pouches a day, the brand, strength and flavour you use, how long you have used pouches, when you usually reach for one, whether you have tried to quit before and what happened, how you want to go about it and, if you add it, what a can costs. Your region (US or UK) comes from your iPhone's settings.
 - Your plan, its start date, your quit date and any changes you make to it.
@@ -21,7 +21,7 @@ Ebb is made by Vijay Kumar, trading as Victoir App Studio. If you have a questio
 - When you accepted the disclaimer and terms.
 - Your settings, and the weekly note.
 
-This is stored in Ebb's own storage on your iPhone. Its widgets read the same storage. Ebb does not use iCloud and has no server of its own.
+This is stored in Kuit's own storage on your iPhone. Its widgets read the same storage. Kuit does not use iCloud and has no server of its own.
 
 ## The weekly note
 
@@ -29,11 +29,11 @@ The weekly note is written on your iPhone by Apple's on-device model. Nothing ab
 
 ## Subscriptions (Apple and RevenueCat)
 
-You subscribe through Apple, and Apple handles the payment. Ebb uses RevenueCat to check whether your subscription is active. RevenueCat receives your purchase details from Apple with an anonymous ID. Ebb never sends it your name, email, answers or logs.
+You subscribe through Apple, and Apple handles the payment. Kuit uses RevenueCat to check whether your subscription is active. RevenueCat receives your purchase details from Apple with an anonymous ID. Kuit never sends it your name, email, answers or logs.
 
 ## Anonymous usage counts (TelemetryDeck)
 
-To see which parts of the app help, Ebb sends anonymous counts to TelemetryDeck, such as: setup started or finished, the plan or the subscription screen viewed, a trial started, a pouch or a slip logged, the craving help used, a plan step taken or changed. Some counts carry broad ranges, for example a strength band or a pouches-a-day range, never your exact numbers, brand, notes or dates.
+To see which parts of the app help, Kuit sends anonymous counts to TelemetryDeck, such as: setup started or finished, the plan or the subscription screen viewed, a trial started, a pouch or a slip logged, the craving help used, a plan step taken or changed. Some counts carry broad ranges, for example a strength band or a pouches-a-day range, never your exact numbers, brand, notes or dates.
 
 TelemetryDeck uses a scrambled device ID, not your name, email or advertising ID, and does not track you across apps.
 
@@ -46,9 +46,9 @@ Reminders (a plan step day, your busiest time of day, or the days before a trial
 ## Exporting and sharing
 
 - **Export data** (Profile) makes a CSV file of your pouch and craving logs. It goes only where you send it.
-- If you share your progress, Ebb makes an image that you send yourself. It shows no name, brand, dates or logs.
+- If you share your progress, Kuit makes an image that you send yourself. It shows no name, brand, dates or logs.
 
-## What Ebb does not do
+## What Kuit does not do
 
 - No account and no sign-in.
 - No ads and no tracking across apps or websites.
@@ -60,9 +60,9 @@ Reminders (a plan step day, your busiest time of day, or the days before a trial
 - **Everything:** delete the app to remove all of it from your iPhone, including your settings and the weekly note.
 - To cancel a subscription, open your iPhone's Settings, tap your name, then Subscriptions.
 
-## Who Ebb is for
+## Who Kuit is for
 
-Ebb is for adults aged 18 and over, or the legal age to buy nicotine where they live. It is a tracking and planning tool, not medical advice, and it does not recommend a nicotine strength or dose. Its nicotine figures are estimates of the nicotine content in the pouches you log, not the amount your body absorbs.
+Kuit is for adults aged 18 and over, or the legal age to buy nicotine where they live. It is a tracking and planning tool, not medical advice, and it does not recommend a nicotine strength or dose. Its nicotine figures are estimates of the nicotine content in the pouches you log, not the amount your body absorbs.
 
 ## Changes
 
